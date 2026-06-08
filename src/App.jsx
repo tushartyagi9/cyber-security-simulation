@@ -111,7 +111,7 @@ function smartAttack(defense) {
   let cumulative = 0;
 
   for (let i = 0; i < probs.length; i++) {
-    cumulative =cumulative+ probs[i];
+    cumulative += probs[i];
     if (r <= cumulative) {
       return { target: i, scores, expectedGain: scores[i] };
     }
